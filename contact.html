@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kreo Studio | Contact</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+<div class="logo">
+<img src="lanscape.png" alt="Kreo Studio Logo">
+</div>
+<nav id="nav">
+<a href="index.html" class="reveal">Home</a>
+<a href="services.html" class="reveal">Services</a>
+<a href="portfolio.html" class="reveal">Portfolio</a>
+<a href="testimonials.html" class="reveal">Clients</a>
+<a href="contact.html" class="reveal">Contact</a>
+</nav>
+<div class="menu" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <p>Start your project with us today.</p>
+</section>
+<!-- Contact Form -->
+<form class="contact-form reveal" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="email" name="email" placeholder="Your Email" required>
+<textarea name="message" placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+<!-- Social Links -->
+<div class="social-icons reveal">
+<a href="https://www.instagram.com/YOUR_INSTAGRAM" target="_blank" class="social-icon">
+<img src="icons/instagram.png" alt="Instagram">
+</a>
+<a href="https://www.facebook.com/YOUR_FACEBOOK" target="_blank" class="social-icon">
+<img src="icons/facebook.png" alt="Facebook">
+</a>
+<a href="https://wa.me/YOUR_WHATSAPP_NUMBER" target="_blank" class="social-icon">
+<img src="icons/whatsapp.png" alt="WhatsApp">
+</a>
+</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
